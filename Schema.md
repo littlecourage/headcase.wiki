@@ -44,4 +44,13 @@
 
 * ```user_id``` references ```users```
 * ```pack_id``` references ```packs```
-* index on ```[:pack_id, :user_id], unique: true``` 
+* index on ```[:pack_id, :user_id], unique: true```
+
+## ```meditation completions```
+| column name  | data type  | details  |
+|:--|:--|:--|
+| ```id```  | integer  | not null, primary key  |
+| ```meditation_id```  | integer  | not null, indexed, foreign key  |
+| ```user_pack_id```  | integer  | not null, indexed, foreign key  |
+| ```created_at```  | datetime  | not null  |
+| ```updated_at```  | datetime  | not null  |
