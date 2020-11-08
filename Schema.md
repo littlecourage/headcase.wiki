@@ -33,7 +33,7 @@
 * ```pack_id``` references ```packs```
 * index on ```pack_id```
 
-## ```user's packs```
+## ```user packs```
 | column name  | data type  | details  |
 |:--|:--|:--|
 | ```id```  | integer  | not null, primary key  |
