@@ -47,7 +47,7 @@
 * ```pack_id``` references ```packs```
 * index on ```[:pack_id, :user_id], unique: true```
 
-## ```meditation completions```
+## ```meditation_completions```
 | column name  | data type  | details  |
 |:--|:--|:--|
 | ```id```  | integer  | not null, primary key  |
