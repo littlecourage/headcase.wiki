@@ -27,13 +27,14 @@
 |:--|:--|:--|
 | ```id```  | integer  | not null, primary key  |
 | ```pack_id```  | integer  | not null, indexed, foreign key  |
+| ```audio_id```  | integer  | not null, indexed, foreign key  |
 | ```created_at```  | datetime  | not null  |
 | ```updated_at```  | datetime  | not null  |
 
 * ```pack_id``` references ```packs```
 * index on ```pack_id```
 
-## ```user packs```
+## ```user_packs```
 | column name  | data type  | details  |
 |:--|:--|:--|
 | ```id```  | integer  | not null, primary key  |
@@ -52,5 +53,16 @@
 | ```id```  | integer  | not null, primary key  |
 | ```meditation_id```  | integer  | not null, indexed, foreign key  |
 | ```user_pack_id```  | integer  | not null, indexed, foreign key  |
+| ```created_at```  | datetime  | not null  |
+| ```updated_at```  | datetime  | not null  |
+
+* ```user_pack_id``` references ```user_packs```
+* ```meditation_id``` references ```meditations```
+
+## ```audio_tracks```
+| column name  | data type  | details  |
+|:--|:--|:--|
+| ```id```  | integer  | not null, primary key  |
+| ```url```  | string  | not null |
 | ```created_at```  | datetime  | not null  |
 | ```updated_at```  | datetime  | not null  |
