@@ -32,7 +32,9 @@
 | ```updated_at```  | datetime  | not null  |
 
 * ```pack_id``` references ```packs```
+* ```audio_id``` references ```audio_tracks```
 * index on ```pack_id```
+* index on ```audio_id```
 
 ## ```user_packs```
 | column name  | data type  | details  |
