@@ -9,7 +9,7 @@ entities : {
   session: {
     currentUserId: 3
   },
-  packs: {
+  userPacks: {
     8: {
       id: 8,
       title: "Happiness"
@@ -23,11 +23,12 @@ entities : {
       title: "Basics"
     },
   },
-  mediations: {
+  meditations: {
     543: {
       id: 543,
       packId: 8,
-      audioId: 683
+      audioId: 683,
+      length: 10
     },
   },
   errors: {
