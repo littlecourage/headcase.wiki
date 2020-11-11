@@ -21,7 +21,7 @@
 ### ```user_packs```
 * ```GET /api/user_packs/:id``` - returns a logged in user's packs
 * ```POST /api/packs/:pack_id/user_packs``` - adds a pack to user's packs
-
+* ```DELETE /api/user_packs/:id``` - removes a pack from a user's packs
 
 ### ```meditation_completions```
 * ```GET /api/meditation_completions/:id``` - returns a logged in user's completed meditations
