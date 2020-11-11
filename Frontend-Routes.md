@@ -1,4 +1,4 @@
-## Backend Routes
+## Frontend Routes
 
 * ```/login```
   * SessionForm
