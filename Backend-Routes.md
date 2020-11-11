@@ -25,3 +25,4 @@
 
 ##```meditation_completions```
 * ```GET /api/meditation_completions/:id``` - returns a logged in user's completed meditations
+* ```POST /api/meditation_completions/:id``` - adds a meditation to a user's completed mediations
