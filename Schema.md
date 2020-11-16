@@ -31,6 +31,7 @@
 |:--|:--|:--|
 | ```id```  | integer  | not null, primary key  |
 | ```pack_id```  | integer  | not null, indexed, foreign key  |
+| ```order```  | integer  | not null |
 | ```audio_id```  | integer  | not null, indexed, foreign key  |
 | ```created_at```  | datetime  | not null  |
 | ```updated_at```  | datetime  | not null  |
