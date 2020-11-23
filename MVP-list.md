@@ -10,7 +10,7 @@ Headcase, a headspace clone, is a mediation application that allows users to str
 * Certain features will not be accessible without logging in (streaming mediations and viewing user timeline)
 
 ### 3. Dashboard and Profile (11/20/2020, 2 days)
-* Users have a private dashboard where they can access their mediation stats and timeline
+* Users have a private dashboard
 * Users can view which mediation packs they have added to their account
 
 ### 4. Discover page (11/22/2020, 2 days)
